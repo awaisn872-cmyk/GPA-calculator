@@ -1,0 +1,4 @@
+﻿  gpa calculator.cpp
+D:\oop lab\gpa calculator\gpa calculator\gpa calculator.cpp(9,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\oop lab\gpa calculator\gpa calculator\gpa calculator.cpp(74,36): error C3861: 'to_string': identifier not found
+D:\oop lab\gpa calculator\gpa calculator\gpa calculator.cpp(75,27): error C3861: 'to_string': identifier not found
